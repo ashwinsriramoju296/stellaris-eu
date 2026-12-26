@@ -1,0 +1,8 @@
+{
+  "service": "stellaris-eu",
+  "module": "eu_upgrade.observatory_scheduler",
+  "edition": "eu",
+  "licence": "BSD-3-Clause",
+  "port": 8080,
+  "min_elevation_deg": 30
+}
