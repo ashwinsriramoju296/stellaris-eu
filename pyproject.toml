@@ -1,5 +1,5 @@
 [project]
-name = "astropy"
+name = "stellaris-eu"
 dynamic = [
     "version"
 ]
